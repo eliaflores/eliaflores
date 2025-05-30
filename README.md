@@ -1,16 +1,25 @@
-## Hi there 👋
+# Elia Fernanda Flores Fierro
 
-<!--
-**eliaflores/eliaflores** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+👩‍💻 Mechatronics Engineer from La Salle Chihuahua  
+🔬 Focused on industrial automation, artificial intelligence, and mechanical design  
+📍 Chihuahua, MX | 🌐 [LinkedIn](https://www.linkedin.com/in/eliafloresf)
 
-Here are some ideas to get you started:
+## 💼 Experience
+- AI vision system implementation using YOLO for production line optimization – Lutron
+- Diagnostic analysis in electronics – Jabil
+- CAD fixture design & production support – SolidWorks, NX
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Technologies & Tools
+- Languages: Python, C, C++, C#, MATLAB  
+- CAD: SolidWorks (CSWA, CSWPA-DT, CSWP-SM), NX, CATIA  
+- AI & Vision: PyTorch, OpenCV, YOLOv5  
+- Microcontrollers: ESP32, Raspberry Pi, PIC  
+- Software: Visual Studio, Jupyter, Anaconda, Colab, Office
+
+## 📈 Certifications
+- Lean Six Sigma (Black, Green, Yellow, White Belt)
+- Certified SOLIDWORKS Associate (2025)
+
+## 🔍 Interests
+AI for manufacturing, robotics, computer vision, and aerospace systems.
+
