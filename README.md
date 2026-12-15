@@ -1,25 +1,24 @@
 # Elia Fernanda Flores Fierro
+**Process Engineer | Mechatronics | Python & Computer Vision for Manufacturing**
 
-👩‍💻 Mechatronics Engineer from La Salle Chihuahua  
-🔬 Focused on industrial automation, artificial intelligence, and mechanical design  
-📍 Chihuahua, MX | 🌐 [LinkedIn](https://www.linkedin.com/in/eliafloresf)
+🔧 Featured Projects
+- **Vision Inspection System**: automated defect detection on a production line → [result/metric]
+- **Planificador**: Flask web app for production line sequencing → [result/metric]
+- **Standard Work Tracker**: Python/Excel automation for standard work documentation
+- **Life Planner**: personal web app for habits, goals and finances
 
-## 💼 Experience
-- AI vision system implementation using YOLO for production line optimization – Lutron
-- Diagnostic analysis in electronics – Jabil
-- CAD fixture design & production support – SolidWorks, NX
+🛠️ Tech Stack
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?logo=flask&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?logo=opencv&logoColor=white)
+![SolidWorks](https://img.shields.io/badge/SolidWorks-E2231A?logo=dassaultsystemes&logoColor=white)
 
-## 🛠️ Technologies & Tools
-- Languages: Python, C, C++, C#, MATLAB  
-- CAD: SolidWorks (CSWA, CSWPA-DT, CSWP-SM), NX, CATIA  
-- AI & Vision: PyTorch, OpenCV, YOLOv5  
-- Microcontrollers: ESP32, Raspberry Pi, PIC  
-- Software: Visual Studio, Jupyter, Anaconda, Colab, Office
+📜 Certifications
+CSWA · CSWP-SM · CSWPA-DT · Lean Six Sigma Yellow Belt
 
-## 📈 Certifications
-- Lean Six Sigma (Black, Green, Yellow, White Belt)
-- Certified SOLIDWORKS Associate (2025)
+🌱 Currently
+Learning German 🇩🇪 
 
-## 🔍 Interests
-AI for manufacturing, robotics, computer vision, and aerospace systems.
+📫 Contact
+[LinkedIn]((https://www.linkedin.com/in/eliafloresf) · [email](eliafloresss2002@gmail.com)
 
