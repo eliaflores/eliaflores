@@ -20,5 +20,5 @@ CSWA · CSWP-SM · CSWPA-DT · Lean Six Sigma Yellow Belt
 Learning German 🇩🇪 
 
 📫 Contact
-[LinkedIn]((https://www.linkedin.com/in/eliafloresf) · [email](eliafloresss2002@gmail.com)
+LinkedIn (https://www.linkedin.com/in/eliafloresf) · [email](eliafloresss2002@gmail.com)
 
