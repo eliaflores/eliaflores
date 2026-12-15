@@ -2,8 +2,8 @@
 **Process Engineer | Mechatronics | Python & Computer Vision for Manufacturing**
 
 🔧 Featured Projects
-- **Vision Inspection System**: automated defect detection on a production line → [result/metric]
-- **Planificador**: Flask web app for production line sequencing → [result/metric]
+- **Vision Inspection System**: automated defect detection on a production line 
+- **Planificador**: Flask web app for production line sequencing 
 - **Standard Work Tracker**: Python/Excel automation for standard work documentation
 - **Life Planner**: personal web app for habits, goals and finances
 
